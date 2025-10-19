@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ShopEasy - Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/x-icon" href="favicon.png">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">ShopEasy</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <form class="search" action="#" method="get" aria-label="Search form">
+          <input type="search" name="q" placeholder="Search products..." aria-label="Search products">
+        </form>
+        <a class="cart" href="#">Cart (0)</a>
+      </div>
+      <button class="nav-toggle" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Discover Your Next Favorite Thing</h1>
+          <p>Quality products, great prices — delivered fast. No signup required to browse.</p>
+          <a class="cta" href="products.html">Shop Now</a>
+        </div>
+        <div class="hero-image" role="img" aria-label="Hero image">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1200&q=80&auto=format&fit=crop" alt="Assorted products">
+        </div>
+      </div>
+    </section>
+
+    <section class="featured container">
+      <h2>Featured Collections</h2>
+      <div class="collections">
+        <article class="card">
+          <img src="electronics.jpg" alt="Gadgets">
+          <h3>Electronics</h3>
+          <p>Latest gadgets and accessories.</p>
+        </article>
+        <article class="card">
+          <img src="fashion.jpg" alt="Clothes">
+          <h3>Fashion</h3>
+          <p>Trendy apparel for all seasons.</p>
+        </article>
+        <article class="card">
+          <img src="home.jpg" alt="Home">
+          <h3>Home</h3>
+          <p>Decor and essentials for your space.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="products container">
+      <h2>Popular Products</h2>
+      <div class="product-grid">
+        <!-- Repeatable product card (no JS) -->
+        <article class="product">
+          <img src="headphones.jpg" alt="Product 1">
+          <h3>Wireless Headphones</h3>
+          <p class="price">Rs. 4,999</p>
+          <a class="btn" href="#">View</a>
+        </article>
+        <article class="product">
+          <img src="shirt.jpg" alt="Product 2">
+          <h3>Cotton Shirt</h3>
+          <p class="price">Rs. 1,499</p>
+          <a class="btn" href="#">View</a>
+        </article>
+        <article class="product">
+          <img src="watch1.jpg" alt="Product 3">
+          <h3>Smart Watch</h3>
+          <p class="price">Rs. 6,299</p>
+          <a class="btn" href="#">View</a>
+        </article>
+        <article class="product">
+          <img src="lamp.jpg" alt="Product 4">
+          <h3>Table Lamp</h3>
+          <p class="price">Rs. 899</p>
+          <a class="btn" href="#">View</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="newsletter container">
+      <div class="newsletter-inner">
+        <h2>Stay in the loop</h2>
+        <p>Get updates about deals and new arrivals.</p>
+        <form class="subscribe" action="#" method="post">
+          <input type="email" name="email" placeholder="Enter your email" aria-label="Email">
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <<!-- ===== CONTACT SECTION ===== -->
+<section id="contact" class="contact container">
+  <h2>Contact Us</h2>
+  <p class="muted">We’d love to hear from you! Fill out the form below or reach us through social media.</p>
+
+  <div class="contact-grid">
+    <form class="contact-form" action="#" method="post">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <div class="contact-info">
+      <h3>Get in Touch</h3>
+      <p><strong>Email:</strong> hello@shopeasy.example</p>
+      <p><strong>Phone:</strong> +92 300 1234567</p>
+      <div class="socials">
+        <a href="#"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/facebook.svg" alt="Facebook"></a>
+        <a href="#"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/instagram.svg" alt="Instagram"></a>
+        <a href="#"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/twitter.svg" alt="Twitter"></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <h3>ShopEasy</h3>
+      <p>Your trusted e-commerce store for quality and affordability.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Newsletter</h4>
+      <p>Stay updated on our latest offers.</p>
+      <form class="footer-newsletter" action="#" method="post">
+        <input type="email" placeholder="Enter your email">
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 ShopEasy. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
